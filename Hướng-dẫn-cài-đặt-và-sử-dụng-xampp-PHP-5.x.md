@@ -12,7 +12,7 @@ Nhấn nút next để bắt đầu cài đặt xampp.
 
 Bạn không cần quan tâm tới phần mà tôi bôi đỏ lên, nên để mặc định khi cài đặt cũng được và tiếp tục nhấn next.
 
-![huong dan cai dat web server xampp](http://laptrinhweb.org/wp-content/uploads/2015/03/install-xampp-step3.png)
+![huong dan cai dat web server xampp ](http://laptrinhweb.org/wp-content/uploads/2015/03/install-xampp-step3.png)
 
 Phần mềm yêu cầu bạn chọn ổ đĩa cài đặt, mặc đinh là ổ C, bạn có thể chọn bất kì ổ đĩa nào bạn thích, nhưng tốt nhất cài ở ổ C đi hen.
 
@@ -30,5 +30,5 @@ Ok, Thanh màu xanh đó chạy xong thì xem như bạn đã cài đặt thành
 
 Bạn chỉ việc click vào phần start của apache & mysql là quá đủ cho một cuộc tình rồi, vì 2 em này sẽ kết hợp lại với nhau tạo lên một webserver.
 
-[Còn nữa. Nhấn vào đây để xem chi tiết](http://laptrinhweb.org/cai-dat-va-su-dung-xampp/)
+Còn nữa. Nhấn vào [Hướng dẫn cài đặt và sử dụng xampp PHP 5.x](http://laptrinhweb.org/cai-dat-va-su-dung-xampp/)
 
