@@ -30,5 +30,5 @@ Ok, Thanh màu xanh đó chạy xong thì xem như bạn đã cài đặt thành
 
 Bạn chỉ việc click vào phần start của apache & mysql là quá đủ cho một cuộc tình rồi, vì 2 em này sẽ kết hợp lại với nhau tạo lên một webserver.
 
-Còn nữa. Nhấn vào [Hướng dẫn cài đặt và sử dụng xampp PHP 5.x](http://laptrinhweb.org/cai-dat-va-su-dung-xampp/)
+Còn nữa. Nhấn vào [Hướng dẫn cài đặt và sử dụng xampp PHP 5.x](http://laptrinhweb.org/cai-dat-va-su-dung-xampp/)để xem chi tiết
 
